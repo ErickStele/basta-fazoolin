@@ -1,0 +1,5 @@
+# Basta Fazoolin' - Restaurant Management System
+# Dependencies
+# This project uses only Python standard library modules
+
+Python>=3.6
