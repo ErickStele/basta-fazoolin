@@ -200,6 +200,19 @@ This project showcases proficiency in:
 
 ---
 
+## 📖 Attribution
+
+This project was developed as part of the **Codecademy "Basta Fazoolin'" curriculum** for learning object-oriented programming in Python. While the project structure and requirements follow the educational material, the implementation includes:
+
+- Original code organization and modular structure
+- Comprehensive documentation and docstrings
+- Professional README with installation and usage instructions
+- MIT License for educational and portfolio purposes
+
+**Purpose**: This repository serves as a **learning portfolio project** demonstrating OOP skills and Python best practices for Machine Learning/AI Engineer positions.
+
+---
+
 ## 🔗 Repository
 
 - **GitHub**: [ErickStele/basta-fazoolin](https://github.com/ErickStele/basta-fazoolin)
